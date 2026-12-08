@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#07172d">
+<title>Nails by Gih | Agendamentos</title>
+<style>
+:root{--navy:#061426;--navy2:#0b2340;--blue:#6fa8e8;--ice:#dcecff;--silver:#c9d5e5;--white:#f8fbff}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at top,#17395f 0,#081a30 38%,#030b15 100%);color:var(--white);font-family:Arial,Helvetica,sans-serif;min-height:100vh}
+.wrap{width:min(720px,100%);margin:auto;padding:24px 16px 48px}
+header{text-align:center;padding:24px 12px 18px}
+.mark{width:78px;height:78px;margin:0 auto 14px;border:1px solid #b9d6f6;border-radius:50%;display:grid;place-items:center;color:#b9d6f6;font-size:34px;box-shadow:0 0 28px #4c8ed455,inset 0 0 18px #4c8ed433}
+h1{font-family:Georgia,serif;font-size:clamp(34px,8vw,48px);font-weight:400;margin:4px 0;color:#eaf4ff}
+.sub{color:#c4d5e9;margin:8px 0 0;font-size:15px;line-height:1.5}
+.panel{background:#07172deF;border:1px solid #668db855;border-radius:22px;padding:22px;margin:16px 0;box-shadow:0 16px 45px #0005}
+h2{font-family:Georgia,serif;font-weight:400;font-size:25px;margin:0 0 6px;color:#d7eaff}
+.hint{color:#aebfd3;font-size:13px;line-height:1.5;margin:0 0 18px}
+label,.legend{display:block;font-size:14px;font-weight:700;color:#e4efff;margin:16px 0 8px}
+input,select,textarea{width:100%;border:1px solid #7797bb77;border-radius:12px;background:#0c223c;color:#fff;padding:13px 14px;font:inherit;outline:none}
+input:focus,select:focus,textarea:focus{border-color:var(--blue);box-shadow:0 0 0 3px #6fa8e833}
+input::placeholder,textarea::placeholder{color:#91a7c1}
+textarea{min-height:94px;resize:vertical}
+.options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.opt{display:flex;align-items:flex-start;gap:9px;background:#0c223c;border:1px solid #7797bb55;border-radius:12px;padding:11px;font-size:13px;line-height:1.35}
+.opt input{width:17px;height:17px;margin:1px 0 0;accent-color:#78b4f5;flex:none}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.small{font-size:12px;color:#9fb3cb;line-height:1.5;margin-top:7px}
+button{width:100%;border:0;border-radius:14px;padding:16px 18px;background:linear-gradient(120deg,#3979bd,#8fc4ff);color:#061426;font-weight:800;font-size:16px;cursor:pointer;margin-top:20px;box-shadow:0 8px 24px #2f78bd55}
+button:hover{filter:brightness(1.08)}
+.foot{text-align:center;color:#9fb3cb;font-size:12px;line-height:1.6;padding:12px}
+.heart{color:#8fc4ff}
+@media(max-width:480px){.row{grid-template-columns:1fr}.options{grid-template-columns:1fr}.panel{padding:18px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="mark">✧</div>
+  <h1>Nails by Gih</h1>
+  <p class="sub">Unhas feitas com carinho e dedicação ♡<br>Solicite seu orçamento e horário</p>
+</header>
+
+<form id="booking">
+<section class="panel">
+  <h2>Vamos agendar?</h2>
+  <p class="hint">Preencha seus dados e conte como gostaria de fazer suas unhas. Seu pedido será enviado diretamente para o WhatsApp da Gih.</p>
+  <label for="name">Seu nome *</label>
+  <input id="name" name="name" placeholder="Como podemos te chamar?" required maxlength="70">
+  <label for="phone">Seu telefone *</label>
+  <input id="phone" name="phone" type="tel" placeholder="(11) 99999-9999" required maxlength="20">
+</section>
+
+<section class="panel">
+  <h2>Escolha o serviço</h2>
+  <p class="hint">Você pode selecionar mais de uma opção, se precisar.</p>
+  <div class="options">
+    <label class="opt"><input type="checkbox" name="service" value="Manicure tradicional">Manicure tradicional (mãos)</label>
+    <label class="opt"><input type="checkbox" name="service" value="Esmaltação das mãos">Esmaltação das mãos</label>
+    <label class="opt"><input type="checkbox" name="service" value="Pedicure tradicional">Pedicure tradicional (pés)</label>
+    <label class="opt"><input type="checkbox" name="service" value="Esmaltação dos pés">Esmaltação dos pés</label>
+    <label class="opt"><input type="checkbox" name="service" value="Banho de gel">Banho de gel</label>
+    <label class="opt"><input type="checkbox" name="service" value="Alongamento em gel">Alongamento em gel</label>
+    <label class="opt"><input type="checkbox" name="service" value="Fibra de vidro">Fibra de vidro</label>
+    <label class="opt"><input type="checkbox" name="service" value="Decoração simples">Decoração simples</label>
+  </div>
+  <label for="length">Comprimento desejado (se houver alongamento)</label>
+  <select id="length">
+    <option value="">Selecione (opcional)</option>
+    <option>Curto</option><option>Médio</option><option>Longo</option><option>Quero orientação</option>
+  </select>
+  <label for="shape">Formato desejado (opcional)</label>
+  <select id="shape">
+    <option value="">Selecione</option>
+    <option>Quadrada</option><option>Quadrada com cantos arredondados</option>
+    <option>Amendoada</option><option>Oval</option><option>Não sei ainda</option>
+  </select>
+  <label for="decor">Como gostaria da decoração?</label>
+  <textarea id="decor" placeholder="Ex.: francesinha, brilho, desenho delicado... (opcional)"></textarea>
+</section>
+
+<section class="panel">
+  <h2>Data e horário</h2>
+  <p class="hint">Informe sua preferência. A Gih confirmará a disponibilidade pelo WhatsApp.</p>
+  <div class="row">
+    <div><label for="date">Data desejada *</label><input id="date" type="date" required></div>
+    <div><label for="time">Horário desejado *</label><input id="time" type="time" required></div>
+  </div>
+  <label for="flex">Tem flexibilidade?</label>
+  <select id="flex"><option>Posso ajustar o horário</option><option>Preciso desse horário</option><option>Posso em outro dia também</option></select>
+  <label for="notes">Mais alguma informação?</label>
+  <textarea id="notes" placeholder="Conte se já está com alongamento, se precisa de manutenção ou outra informação importante."></textarea>
+</section>
+
+<section class="panel">
+  <h2>Seu orçamento</h2>
+  <p class="hint">O valor será avaliado pela Gih conforme o serviço escolhido e os detalhes do pedido. Você receberá o orçamento pelo WhatsApp antes da confirmação.</p>
+  <button type="submit">Enviar pedido pelo WhatsApp ↗</button>
+  <p class="small">Ao tocar no botão, o WhatsApp será aberto com sua solicitação preenchida. Revise e envie a mensagem para concluir o pedido.</p>
+</section>
+</form>
+<div class="foot">Nails by Gih <span class="heart">♡</span><br>Seu momento de cuidado começa aqui.</div>
+</div>
+<script>
+const dateInput=document.getElementById('date');
+const today=new Date();
+const localToday=new Date(today.getTime()-today.getTimezoneOffset()*60000).toISOString().slice(0,10);
+dateInput.min=localToday;
+document.getElementById('booking').addEventListener('submit',function(e){
+  e.preventDefault();
+  const services=[...document.querySelectorAll('input[name="service"]:checked')].map(x=>x.value);
+  if(!services.length){alert('Selecione pelo menos um serviço.');return;}
+  const v=id=>document.getElementById(id).value.trim();
+  const date=v('date').split('-').reverse().join('/');
+  const lines=[
+    'Olá, Gih! 💙 Gostaria de solicitar um orçamento e verificar um horário no Nails by Gih.',
+    '',
+    '*Nome:* '+v('name'),
+    '*Telefone:* '+v('phone'),
+    '*Serviço(s):* '+services.join(', '),
+    '*Comprimento:* '+(v('length')||'Não informado'),
+    '*Formato:* '+(v('shape')||'Não informado'),
+    '*Decoração:* '+(v('decor')||'Não informada'),
+    '*Data desejada:* '+date,
+    '*Horário desejado:* '+v('time'),
+    '*Flexibilidade:* '+v('flex'),
+    '*Observações:* '+(v('notes')||'Nenhuma'),
+    '',
+    'Se possível, me envie o orçamento e confirme se há disponibilidade. Obrigada! ♡'
+  ];
+  const url='https://wa.me/5511970802707?text='+encodeURIComponent(lines.join('\n'));
+  window.location.href=url;
+});
+</script>
+</body>
+</html>
